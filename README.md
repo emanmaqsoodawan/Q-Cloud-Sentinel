@@ -4,6 +4,12 @@
 
 ---
 
+### 🌐 Live Interactive Web Demo (No Phone/Installation Needed)
+Click the link below to run and test **Q-Cloud Sentinel** live directly inside your web browser:
+👉 **[🎮 Launch Live Web Demo on Appetize.io](https://appetize.io/launch/app/android/com.qcloudsentinel.app?device=pixel7&osVersion=13.0&toolbar=true)**
+
+---
+
 ## 🌟 Executive Summary
 
 **Q-Cloud Sentinel** is an advanced, weather-adaptive quantum-inspired cloud telemetry guard designed to secure, route, and audit critical atmospheric sensor data streams across global multi-region cloud infrastructures.
@@ -70,6 +76,13 @@ The system combines **Quantum Key Distribution (BB84 QKD)** simulation, **Quantu
 
 ---
 
+## 📱 Live Web Demo & Releases
+
+- 🎮 **Live Web Demo**: [Run in Browser on Appetize.io](https://appetize.io/launch/app/android/com.qcloudsentinel.app?device=pixel7&osVersion=13.0&toolbar=true)
+- 📦 **Download APK**: [GitHub Official Release v1.0.0](https://github.com/emanmaqsoodawan/Q-Cloud-Sentinel/releases)
+
+---
+
 ## 🛠️ Tech Stack & Dependencies
 
 - **Language**: 100% Java
@@ -107,10 +120,10 @@ QCloudSentinel/
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/Q-Cloud-Sentinel.git
+   git clone https://github.com/emanmaqsoodawan/Q-Cloud-Sentinel.git
    ```
 2. **Open in Android Studio**:
-   - Launch Android Studio (Ladybug / Jellyfish or newer).
+   - Launch Android Studio.
    - Select **Open** and choose the `QCloudSentinel` folder.
 3. **Build & Run**:
    - Allow Gradle Sync to finish.

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Q-Cloud Sentinel</string>
+    <string name="nav_radar">Radar &amp; Router</string>
+    <string name="nav_transmit">Transmit Guard</string>
+    <string name="nav_audit">Audit Queue</string>
+    <string name="summary_total_jobs">Total Jobs</string>
+    <string name="summary_queued">Queued</string>
+    <string name="summary_avg_rtt">Avg RTT</string>
+    <string name="summary_channel">Channel</string>
+    <string name="status_safe">SAFE</string>
+    <string name="status_unsafe">UNSAFE</string>
+</resources>

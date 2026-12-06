@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.QCloudSentinel" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/quantum_primary</item>
+        <item name="colorSecondary">@color/quantum_secondary</item>
+        <item name="android:statusBarColor">@color/quantum_background</item>
+        <item name="android:windowBackground">@color/quantum_background</item>
+        <item name="android:editTextColor">@color/quantum_text_primary</item>
+        <item name="android:textColorPrimary">@color/quantum_text_primary</item>
+        <item name="android:textColorSecondary">@color/quantum_text_secondary</item>
+        <item name="android:textColorHint">@color/quantum_text_secondary</item>
+    </style>
+
+    <style name="Theme.QCloudSentinel" parent="Base.Theme.QCloudSentinel" />
+</resources>

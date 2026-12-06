@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_radar"
+        android:icon="@drawable/ic_radar"
+        android:title="@string/nav_radar" />
+    <item
+        android:id="@+id/navigation_transmit"
+        android:icon="@drawable/ic_transmit"
+        android:title="@string/nav_transmit" />
+    <item
+        android:id="@+id/navigation_audit"
+        android:icon="@drawable/ic_audit"
+        android:title="@string/nav_audit" />
+</menu>
